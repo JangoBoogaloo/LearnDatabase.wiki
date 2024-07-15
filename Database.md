@@ -6,9 +6,14 @@ Structure Types
 * Graph
 * Document (e.g. JSON)
 
-# Type
 ## Relational Database
 * store structured data in tabular(表格) form
+
+### Primary Key Field
+Unique value to distinguish records in a database table
+
+### Foreign Key Field
+Field in one table that connects to the primary key field in the original table
 
 ## NoSQL Database
 * Flexible structure for storing & scaling data
