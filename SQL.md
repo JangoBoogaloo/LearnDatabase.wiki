@@ -16,5 +16,8 @@ SQL -> DBMS -> instructions applied to DB
 * `Delete`
 
 ## DQL (Query)
+* `Select` with filter criteria
 
 ## DCL (Control)
+* `Grant` give access privileges
+* `Revoke` revert access privileges
