@@ -5,3 +5,10 @@ SQL -> DBMS -> instructions applied to DB
 
 ## CRUD
 
+## DDL (Definition)
+
+## DML (Manipulation)
+
+## DQL (Query)
+
+## DCL (Control)
