@@ -11,6 +11,9 @@ SQL -> DBMS -> instructions applied to DB
 * Remove object (table) - `Drop`
 
 ## DML (Manipulation)
+* `Insert`
+* `Update`
+* `Delete`
 
 ## DQL (Query)
 
