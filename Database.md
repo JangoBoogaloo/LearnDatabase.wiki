@@ -22,3 +22,6 @@ Field in one table that connects to the primary key field in the original table
 * Document Database (JSON)
 * Key-value Database
 * Graph database
+
+## Table Definition
+Table = Entity = Object
