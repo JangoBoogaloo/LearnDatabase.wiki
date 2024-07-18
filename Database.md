@@ -42,3 +42,10 @@ CREATE TABLE userdata (
   primary key (userid, userdataid)
 );
 ```
+
+### Integrity constraints
+1. Key constraints
+
+2. Domain constraints
+
+3. Referential integrity constraints
