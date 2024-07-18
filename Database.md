@@ -23,5 +23,9 @@ Field in one table that connects to the primary key field in the original table
 * Key-value Database
 * Graph database
 
-## Table Definition
-Table = Entity = Object
+## Table
+Table = `Entity` = `Object`
+
+### Column = `Field` = `Attribute`
+
+### Row = `Record`
