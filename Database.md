@@ -28,4 +28,6 @@ Table = `Entity` = `Object`
 
 ### Column = `Field` = `Attribute`
 
+Every column have a data type
+
 ### Row = `Record`
