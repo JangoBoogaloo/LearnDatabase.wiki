@@ -43,7 +43,7 @@ CREATE TABLE userdata (
 );
 ```
 
-### Integrity constraints
+### Integrity constraints 完整性约束
 1. Key constraints
 
 2. Domain constraints
