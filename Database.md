@@ -31,3 +31,14 @@ Table = `Entity` = `Object`
 Every column have a data type
 
 ### Row = `Record`
+
+### Primary Key
+A table can use multiple key combine as a primary key
+```SQL
+CREATE TABLE userdata (
+  userid INT,
+  userdataid INT,
+  info char(200),
+  primary key (userid, userdataid)
+);
+```
