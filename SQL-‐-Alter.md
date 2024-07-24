@@ -2,3 +2,8 @@
 ```SQL
 ALTER TABLE table_name ADD (column_name datatype);
 ```
+
+## DROP
+```SQL
+ALTER TABLE table_name DROP COLUMN column_name;
+```
