@@ -14,6 +14,7 @@ SQL -> DBMS -> instructions applied to DB
 * `Insert`
 * `Update`
 * `Delete`
+* `Select` (can be both DML and DQL)
 
 ## DQL (Query)
 * `Select` with filter criteria
