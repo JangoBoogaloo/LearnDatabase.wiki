@@ -14,5 +14,5 @@ Query certain column from a source table and paste result to a column in a targe
 ```SQL
 INSERT INTO target_table_name (target_column_name)
 SELECT source_column_name
-FROM source_table_name
+FROM source_table_name;
 ```
