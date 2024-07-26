@@ -1,3 +1,3 @@
 ```SQL
-INSERT INTO table_name(column_1, column_2) VALUE ("value1", "value2")
+INSERT INTO table_name(column_1, column_2) VALUES ("value1", "value2")
 ```
