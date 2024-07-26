@@ -4,5 +4,5 @@ WHERE column_name = "delete_condition_value";
 ```
 
 ```SQL
-DELETE FROM table_name
+DELETE FROM table_name;
 ```
