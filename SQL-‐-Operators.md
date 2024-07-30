@@ -1,2 +1,10 @@
 # Arithmetic Operators
 `+, -, *, /, %`
+
+## Example
+![image](https://github.com/user-attachments/assets/b7476bab-49f9-4b66-a06e-8b3a0b505fc3)
+
+```SQL
+SELECT salary + allowance FROM employee; 
+```
+![image](https://github.com/user-attachments/assets/64f7cc9d-2d8c-43a8-962c-74db54685eb4)
