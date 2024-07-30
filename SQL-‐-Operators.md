@@ -22,8 +22,8 @@ WHERE salary + allowance = 25000;
 ![image](https://github.com/user-attachments/assets/1b94863f-06a5-4738-97e2-fac9e9ab6369)
 
 # Comparison Operators
-* `Equal to` `=`
-* `Less than` `<`
-* `Greater than` `>`
-* `Not equal to`
-* `Less than or equal to` `>=`
+* `=`
+* `<`
+* `>`
+* Not equal to `<>`
+* Less than or equal to `>=`
