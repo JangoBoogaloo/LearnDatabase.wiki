@@ -8,3 +8,11 @@
 SELECT salary + allowance FROM employee; 
 ```
 ![image](https://github.com/user-attachments/assets/64f7cc9d-2d8c-43a8-962c-74db54685eb4)
+
+```SQL
+SELECT * 
+
+FROM employee 
+
+WHERE salary + allowance = 25000; 
+```
