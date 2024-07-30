@@ -26,4 +26,4 @@ WHERE salary + allowance = 25000;
 * `Less than` `<`
 * `Greater than` `>`
 * `Not equal to`
-* `Less than or equal to`
+* `Less than or equal to` `>=`
