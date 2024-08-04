@@ -33,3 +33,9 @@ SELECT column_name1, column_name2
 FROM table_name
 WHERE country IN ('USA', 'CHINA', 'UK');
 ```
+
+# `SELECT DISTINCT`
+```SQL
+SELECT DISTINCT Country
+FROM student_tbl
+```
