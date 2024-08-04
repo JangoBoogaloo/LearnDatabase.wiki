@@ -18,6 +18,12 @@ SELECT column_name1, column_name2
 FROM table_name
 WHERE date BETWEEN '2010-01-01' AND '2010-12-31';
 ```
+
 ## `LIKE`
+```SQL
+SELECT column_name1, column_name2
+FROM table_name
+WHERE faculty LIKE 'Sc%';
+```
 
 ## `IN`
