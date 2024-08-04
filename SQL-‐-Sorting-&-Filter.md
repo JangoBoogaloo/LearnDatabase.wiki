@@ -11,3 +11,9 @@ SELECT column_name1, column_name2
 FROM table_name
 WHERE column_name = value;
 ```
+
+## `BETWEEN`
+
+## `LIKE`
+
+## `IN`
