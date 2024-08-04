@@ -9,5 +9,5 @@ ORDER BY column_name ASC (or DESC);
 ```SQL
 SELECT column_name1, column_name2
 FROM table_name
-WHERE <condition>;
+WHERE column_name = value;
 ```
