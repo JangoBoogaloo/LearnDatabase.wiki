@@ -35,7 +35,8 @@ WHERE country IN ('USA', 'CHINA', 'UK');
 ```
 
 # `SELECT DISTINCT`
+Showing student's countries without duplicate country value
 ```SQL
 SELECT DISTINCT Country
-FROM student_tbl
+FROM student_tbl;
 ```
