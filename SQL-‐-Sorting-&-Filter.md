@@ -40,3 +40,6 @@ Showing student's countries without duplicate country value
 SELECT DISTINCT Country
 FROM student_tbl;
 ```
+
+## Distinct Combination
+![image](https://github.com/user-attachments/assets/a039f641-29eb-4a8f-a60c-2ceb49566e35)
