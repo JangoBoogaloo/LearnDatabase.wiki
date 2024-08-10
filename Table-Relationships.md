@@ -2,6 +2,13 @@
 
 ## One to Many
 
+Customer
+* `customer_id`
+
+Order
+* `customer_id`
+
+
 ## Many to Many
 
 ## Foreign Key
