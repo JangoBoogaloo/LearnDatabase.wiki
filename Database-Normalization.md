@@ -7,3 +7,6 @@ Insertion of one record leads to the insertion of several more required data set
 
 # Update Anomaly
 Update of one record column leads to further update of other columns
+
+# Deletion Anomaly
+remove one record cause deletion of other data
