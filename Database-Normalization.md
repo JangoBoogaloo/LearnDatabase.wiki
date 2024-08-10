@@ -21,4 +21,4 @@ remove one record cause deletion of other data
 
 
 ## First Normal Form (1NF)
-`Enforce the data atomicity rule and eliminate unnecessary repeating data groups`
+`You can only have one single instance value of the column attribute in any table cell`
