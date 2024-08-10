@@ -2,10 +2,10 @@
 
 ## One to Many
 
-Customer
+Customer - One
 * `customer_id`
 
-Order
+Order - Many
 * foreign key `customer_id`
 
 
