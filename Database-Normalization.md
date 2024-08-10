@@ -1,15 +1,20 @@
 
 ![image](https://github.com/user-attachments/assets/bbc56660-0010-43af-a059-b34cab42e1c8)
 
-# Insert Anomaly
+## Insert Anomaly
 Insertion of one record leads to the insertion of several more required data sets
 
-## Example
+### Example
 * Create a new course enrollment with a new student.
 * This require create a new student record in student table
 
-# Update Anomaly
+## Update Anomaly
 Update of one record column leads to further update of other columns
 
-# Deletion Anomaly
+## Deletion Anomaly
 remove one record cause deletion of other data
+
+# Normalization
+
+## Example - Split to tables
+![image](https://github.com/user-attachments/assets/81021fef-f091-48ec-91f5-0a9639f1b936)
