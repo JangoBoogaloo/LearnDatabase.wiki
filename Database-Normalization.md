@@ -1,2 +1,9 @@
 # Insert Anomaly
 Insertion of one record leads to the insertion of several more required data sets
+
+## Example
+* Create a new course enrollment with a new student.
+* This require create a new student record in student table
+
+# Update Anomaly
+Update of one record column leads to further update of other columns
