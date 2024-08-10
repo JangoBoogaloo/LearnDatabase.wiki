@@ -6,7 +6,7 @@ Customer
 * `customer_id`
 
 Order
-* `customer_id`
+* foreign key `customer_id`
 
 
 ## Many to Many
