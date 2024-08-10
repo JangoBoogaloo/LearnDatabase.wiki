@@ -28,3 +28,5 @@ Order - Many - Child
 
 ## Example
 ![image](https://github.com/user-attachments/assets/34b7db78-1446-480c-a03d-0ec8188e8eaf)
+
+## Entities - Object with related attributes
