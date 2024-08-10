@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/bbc56660-0010-43af-a059-b34cab42e1c8)
+
 # Insert Anomaly
 Insertion of one record leads to the insertion of several more required data sets
 
