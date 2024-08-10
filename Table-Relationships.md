@@ -16,3 +16,12 @@ Order - Many
 Table 1 foreign key -> Table 2 primary key
 
 Table 1 child table, Table parent table
+
+Customer - One - Parent
+* `customer_id`
+
+Order - Many - Child
+* foreign key `customer_id`
+
+* When parent exist, child may not exist
+* When child exist, parent must exist
