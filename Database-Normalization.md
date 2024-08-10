@@ -14,7 +14,7 @@ Update of one record column leads to further update of other columns
 ## Deletion Anomaly
 remove one record cause deletion of other data
 
-# Normalization
+## Normalization
 
-## Example - Split to tables
+### Example - Split to tables
 ![image](https://github.com/user-attachments/assets/81021fef-f091-48ec-91f5-0a9639f1b936)
