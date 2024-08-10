@@ -25,3 +25,6 @@ Order - Many - Child
 
 * When parent exist, child may not exist
 * When child exist, parent must exist
+
+## Example
+![image](https://github.com/user-attachments/assets/34b7db78-1446-480c-a03d-0ec8188e8eaf)
