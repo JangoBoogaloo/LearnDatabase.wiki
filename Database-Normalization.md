@@ -8,10 +8,10 @@ Insertion of one record leads to the insertion of several more required data set
 * Create a new course enrollment with a new student.
 * This require create a new student record in student table
 
-## Update Anomaly <=> 1NF
+## Update Anomaly <=> 1NF, 3NF
 Update of one record column leads to further update of other columns
 
-## Deletion Anomaly
+## Deletion Anomaly <=> 2NF
 remove one record cause deletion of other data
 
 ## Normalization Example - Split to tables
