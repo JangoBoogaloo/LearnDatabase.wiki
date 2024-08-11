@@ -22,14 +22,14 @@ remove one record cause deletion of other data
 ![image](https://github.com/user-attachments/assets/12398fdc-dee0-46e6-8c82-c437e9d4a802)
 
 
-## First Normal Form (1NF)
+## First Normal Form (1NF) - `Duplicate`
 `You can only have one single instance value of the column attribute in any table cell`
 
 ### Result
 ![image](https://github.com/user-attachments/assets/18557692-8f11-48c4-b215-24408dcd2063)
 ![image](https://github.com/user-attachments/assets/cde69f41-e821-4216-ada7-e94bce0786db)
 
-## Second Normal Form (2NF)
+## Second Normal Form (2NF) - `Composite Key - Partial Dependency`
 `Avoid partial dependency relationships between data`
 * Partial dependency refers to tables with a composite primary key. 
 * Namely, a key that consists of a combination of two or more columns, where a non-key attribute value depends only on one part of the composite key. 
