@@ -26,7 +26,7 @@ remove one record cause deletion of other data
 `You can only have one single instance value of the column attribute in any table cell`
 
 ## Second Normal Form (2NF)
-* `Avoid partial dependency relationships between data`
+`Avoid partial dependency relationships between data`
 * Partial dependency refers to tables with a composite primary key. 
 * Namely, a key that consists of a combination of two or more columns, where a non-key attribute value depends only on one part of the composite key. 
 
