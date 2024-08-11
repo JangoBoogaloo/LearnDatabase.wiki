@@ -25,10 +25,18 @@ remove one record cause deletion of other data
 ## First Normal Form (1NF)
 `You can only have one single instance value of the column attribute in any table cell`
 
+### Result
+![image](https://github.com/user-attachments/assets/18557692-8f11-48c4-b215-24408dcd2063)
+![image](https://github.com/user-attachments/assets/cde69f41-e821-4216-ada7-e94bce0786db)
+
 ## Second Normal Form (2NF)
 `Avoid partial dependency relationships between data`
 * Partial dependency refers to tables with a composite primary key. 
 * Namely, a key that consists of a combination of two or more columns, where a non-key attribute value depends only on one part of the composite key. 
+![image](https://github.com/user-attachments/assets/f0676ca2-80b4-48db-97c2-9cddb6d5e6e3)
+### Result
+![image](https://github.com/user-attachments/assets/b70a0792-1569-43fc-ac2f-4712cd9a1431)
+![image](https://github.com/user-attachments/assets/1b6af2f1-a7d1-4979-80b1-8ccfdcd77044)
 
-## Second Normal Form (2NF)
+## Third Normal Form (3NF)
 
