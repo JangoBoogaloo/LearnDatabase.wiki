@@ -39,4 +39,11 @@ remove one record cause deletion of other data
 ![image](https://github.com/user-attachments/assets/1b6af2f1-a7d1-4979-80b1-8ccfdcd77044)
 
 ## Third Normal Form (3NF)
+`No Transitive Dependency`
+* Any non-key attribute in the table may not be functionally dependent on another non-key attribute in the same table
+![image](https://github.com/user-attachments/assets/9a698f27-ac43-4e3d-9973-8116a69e05eb)
+**`Council` relates to `Postcode`**
 
+### Result
+![image](https://github.com/user-attachments/assets/2aa14ad3-6a52-4ddf-a48b-501a1aff0ba5)
+![image](https://github.com/user-attachments/assets/78afe5c7-c286-4801-96ce-e6f954552488)
