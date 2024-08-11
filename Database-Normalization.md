@@ -1,14 +1,14 @@
 
 ![image](https://github.com/user-attachments/assets/bbc56660-0010-43af-a059-b34cab42e1c8)
 
-## Insert Anomaly
+## Insert Anomaly <=> 2NF?
 Insertion of one record leads to the insertion of several more required data sets
 
 ### Example
 * Create a new course enrollment with a new student.
 * This require create a new student record in student table
 
-## Update Anomaly
+## Update Anomaly <=> 1NF
 Update of one record column leads to further update of other columns
 
 ## Deletion Anomaly
